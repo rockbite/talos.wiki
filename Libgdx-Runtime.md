@@ -55,8 +55,7 @@ ParticleEffectInstance effect = effectDescriptor.createEffectInstance();
 When you have the effect it is started by default. And you have to update it on each frame in your act or render or whatever method you have for that that ticks on each frame:
 
 `
- float delta = Gdx.graphics.getDeltaTime();
- effect.update(delta);
+ effect.update(Gdx.graphics.getDeltaTime());
 `
 
 **Rendering it all on-screen**
