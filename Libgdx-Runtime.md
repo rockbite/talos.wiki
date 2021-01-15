@@ -34,43 +34,43 @@ After that make sure to pack all textures that were used in this effect into a T
 
 Load your texture atlas using wither AssetManager or just directly from file:
 
-`
+```java
 TextureAtlas textureAtlas = new TextureAtlas(Gdx.files.internal("/path/to/textureAtlas.atlas"));
-`
+```
 
 The next step is to load the effect descriptor that you will later use to spawn effects of that type:
 
-`
+```java
 ParticleEffectDescriptor effectDescriptor = new ParticleEffectDescriptor(Gdx.files.internal("/path/to/effect.p"), textureAtlas);
-`
+```
 
 **Creating effect and updating it**
 
 Effect descriptor is then used to obtain effect instances
 
-`
+```java
 ParticleEffectInstance effect = effectDescriptor.createEffectInstance();
-`
+```
 
 When you have the effect it is started by default. And you have to update it on each frame in your act or render or whatever method you have for that that ticks on each frame:
 
-`
+```java
  effect.update(Gdx.graphics.getDeltaTime());
-`
+```
 
 **Rendering it all on-screen**
 
 To render a Talos effect you need to create your own or use a default particle renderer.
 
-`
+```java
 SpriteBatchParticleRenderer defaultRenderer = new SpriteBatchParticleRenderer();
 defaultRenderer.setBatch(batch); // use your PolygonSpriteBatch for that, since some effect require polygons to render
-`
+```
 
 Finally, as your effect is loaded working, and animated it's time to simply render it on each frame:
 
-`
+```java
 effect.render(defaultRenderer);
-`
+```
 
 That's it.
