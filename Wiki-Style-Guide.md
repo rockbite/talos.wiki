@@ -26,7 +26,7 @@ Links are done as follows: `[FileName](link to docs) [(code)](link to code)` for
 
 renders the following:
 
-[app](https://github.com/rockbite/talois/blob/master/build.gradle)
+[app](https://github.com/rockbite/talos/blob/master/build.gradle)
 [(code)](https://github.com/rockbite/talos/blob/master/build.gradle)
 
 Don't use non-alphabetic characters in Wiki page names, because not all operating systems can handle
