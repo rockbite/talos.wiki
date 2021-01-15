@@ -9,9 +9,9 @@ Using Talos runtime with libGDX runtime consists of the following steps:
 5. Rendering it all on screen
 
 
-** Setting up your build.gradle **
+**Setting up your build.gradle**
 
-First off you will need to make sure your build.gradle contains Tloas implementation in dependencies list. 
+First off you will need to make sure your build.gradle contains Tloas implementation in the dependencies list. 
 
 `
 dependencies {
@@ -25,12 +25,12 @@ After adding this and gradle syncing your project, things from runtime should be
 If you want to check out demo sources of the usage, check out:
 [(code)](https://github.com/rockbite/talos/blob/master/runtimes/talos-libgdx/test/com/talosvfx/talos/runtime/test/TalosDemo.java)
 
-** Exporting Assets From the Editor **
+**Exporting Assets From the Editor**
 
 When finished making an effect using Talos editor, just head to File->Export to export the file with .p extension. 
 After that make sure to pack all textures that were used in this effect into a TextureAtlas file like you usually do.
 
-** Loading your assets in-game **
+**Loading your assets in-game**
 
 Load your texture atlas using wither AssetManager or just directly from file:
 
@@ -44,7 +44,7 @@ The next step is to load the effect descriptor that you will later use to spawn 
 ParticleEffectDescriptor effectDescriptor = new ParticleEffectDescriptor(Gdx.files.internal("/path/to/effect.p"), textureAtlas);
 `
 
-** Creating effect and updating it **
+**Creating effect and updating it**
 
 Effect descriptor is then used to obtain effect instances
 
@@ -59,7 +59,7 @@ When you have the effect it is started by default. And you have to update it on 
  effect.update(delta);
 `
 
-** Rendering it all on-screen **
+**Rendering it all on-screen**
 
 To render a Talos effect you need to create your own or use a default particle renderer.
 
