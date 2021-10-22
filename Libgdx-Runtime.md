@@ -15,7 +15,7 @@ First off you will need to make sure your build.gradle contains Tloas implementa
 
 `
 dependencies {
-    implementation "com.talosvfx:talos-libgdx:1.3.1"
+    implementation "com.talosvfx:talos-libgdx:1.4.0"
 }
 `
 
